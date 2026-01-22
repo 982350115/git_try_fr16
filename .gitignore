@@ -1,0 +1,18 @@
+# ROS 2 编译产生的文件 (绝对不要上传!)
+build/
+install/
+log/
+
+# Colcon 构建工具缓存
+.colcon/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# VS Code 等编辑器的配置文件夹 (可选，建议忽略)
+.vscode/
+
+# 临时文件
+*.swp
+*~
